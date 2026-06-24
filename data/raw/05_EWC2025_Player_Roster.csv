@@ -1,0 +1,273 @@
+Player_ID,Player_Name,Country,Region,Team,Game,Role,Age,Experience_Years,Previous_Team,Tournament_Place,Prize_Earned_USD,Social_Media_Followers_K
+EWC2025_001,Kasssa,Brazil,South America,VK Gaming,Apex Legends,IGL,24,5,Furia,1,0,45
+EWC2025_002,QQ,China,Asia,VK Gaming,Apex Legends,Fragger,22,4,None,1,0,120
+EWC2025_003,LqDuD,China,Asia,VK Gaming,Apex Legends,Support,21,3,None,1,0,80
+EWC2025_004,Vaxlon,Philippines,Asia,ROC Esports,Apex Legends,IGL,25,6,Team Liquid,2,0,35
+EWC2025_005,Deeds,Australia,Oceania,ROC Esports,Apex Legends,Fragger,23,4,None,2,0,28
+EWC2025_006,Sauceror,USA,North America,ROC Esports,Apex Legends,Support,26,7,TSM,2,0,55
+EWC2025_007,Vein,USA,North America,Ninjas in Pyjamas,Apex Legends,IGL,24,5,Sentinels,3,0,42
+EWC2025_008,Kurev,Russia,Europe,Ninjas in Pyjamas,Apex Legends,Fragger,22,3,None,3,0,18
+EWC2025_009,McLovin,USA,North America,Ninjas in Pyjamas,Apex Legends,Support,23,4,Cloud9,3,0,38
+EWC2025_010,Dashy,USA,North America,OpTic Gaming,Call of Duty Black Ops 6,AR,26,8,OpTic Texas,1,0,850
+EWC2025_011,Huke,USA,North America,OpTic Gaming,Call of Duty Black Ops 6,SMG,25,7,Dallas Empire,1,0,420
+EWC2025_012,Mercules,USA,North America,OpTic Gaming,Call of Duty Black Ops 6,SMG,21,3,None,1,0,95
+EWC2025_013,Shotzzy,USA,North America,OpTic Gaming,Call of Duty Black Ops 6,SMG,23,5,Dallas Empire,1,0,680
+EWC2025_014,04,Canada,North America,Vancouver Surge,Call of Duty Black Ops 6,AR,22,4,None,2,0,32
+EWC2025_015,Abuzah,Morocco,Europe,Vancouver Surge,Call of Duty Black Ops 6,SMG,24,5,Toronto Ultra,2,0,45
+EWC2025_016,Neptune,USA,North America,Vancouver Surge,Call of Duty Black Ops 6,SMG,23,4,None,2,0,38
+EWC2025_017,Nastie,UK,Europe,Vancouver Surge,Call of Duty Black Ops 6,AR,24,5,London Royal Ravens,2,0,52
+EWC2025_018,Abe,Spain,Europe,Movistar KOI,Call of Duty Black Ops 6,AR,22,3,None,3,0,25
+EWC2025_019,CleanX,Denmark,Europe,Movistar KOI,Call of Duty Black Ops 6,SMG,24,5,Toronto Ultra,3,0,48
+EWC2025_020,Insight,UK,Europe,Movistar KOI,Call of Duty Black Ops 6,AR,25,6,Toronto Ultra,3,0,55
+EWC2025_021,JoeDeceives,USA,North America,Movistar KOI,Call of Duty Black Ops 6,SMG,21,2,None,3,0,18
+EWC2025_022,Magnus Carlsen,Norway,Europe,Team Liquid,Chess,Grandmaster,34,20,None,1,0,2500
+EWC2025_023,Alireza Firouzja,France,Europe,Team Falcons,Chess,Grandmaster,21,8,None,2,0,450
+EWC2025_024,Hikaru Nakamura,USA,North America,Team Falcons,Chess,Grandmaster,37,22,None,3,0,3200
+EWC2025_025,Techno4K,Mongolia,Asia,The MongolZ,Counter-Strike 2,AWPer,22,5,None,1,0,180
+EWC2025_026,910,Mongolia,Asia,The MongolZ,Counter-Strike 2,Entry,21,4,None,1,0,120
+EWC2025_027,mzinho,Mongolia,Asia,The MongolZ,Counter-Strike 2,IGL,23,6,None,1,0,150
+EWC2025_028,bLitz,Mongolia,Asia,The MongolZ,Counter-Strike 2,Support,24,6,None,1,0,140
+EWC2025_029,Senzu,Mongolia,Asia,The MongolZ,Counter-Strike 2,Rifler,20,3,None,1,0,95
+EWC2025_030,MAJ3R,Turkey,Europe,Aurora Gaming,Counter-Strike 2,IGL,29,10,Eternal Fire,2,0,220
+EWC2025_031,XANTARES,Turkey,Europe,Aurora Gaming,Counter-Strike 2,Entry,29,11,Eternal Fire,2,0,380
+EWC2025_032,woxic,Turkey,Europe,Aurora Gaming,Counter-Strike 2,AWPer,26,8,Eternal Fire,2,0,290
+EWC2025_033,Wicadia,Turkey,Europe,Aurora Gaming,Counter-Strike 2,Rifler,19,2,None,2,0,85
+EWC2025_034,jottAAA,Turkey,Europe,Aurora Gaming,Counter-Strike 2,Support,22,4,None,2,0,65
+EWC2025_035,NiKo,Bosnia,Europe,Team Falcons,Counter-Strike 2,Entry,28,11,G2 Esports,3,0,950
+EWC2025_036,TeSeS,Denmark,Europe,Team Falcons,Counter-Strike 2,Rifler,26,7,Heroic,3,0,180
+EWC2025_037,m0NESY,Russia,Europe,Team Falcons,Counter-Strike 2,AWPer,20,4,G2 Esports,3,0,720
+EWC2025_038,kyxsan,North Macedonia,Europe,Team Falcons,Counter-Strike 2,IGL,24,5,Astralis,3,0,110
+EWC2025_039,kyousuke,Russia,Europe,Team Falcons,Counter-Strike 2,Support,19,2,None,3,0,75
+EWC2025_040,Yatoro,Ukraine,Europe,Team Spirit,Dota 2,Carry,22,6,None,1,0,320
+EWC2025_041,Larl,Russia,Europe,Team Spirit,Dota 2,Mid,23,5,None,1,0,180
+EWC2025_042,Collapse,Russia,Europe,Team Spirit,Dota 2,Offlane,23,6,None,1,0,210
+EWC2025_043,Rue,Russia,Europe,Team Spirit,Dota 2,Support,21,4,None,1,0,95
+EWC2025_044,Miposhka,Russia,Europe,Team Spirit,Dota 2,Support,26,8,None,1,0,150
+EWC2025_045,skiter,Slovakia,Europe,Team Falcons,Dota 2,Carry,26,8,Tundra Esports,2,0,140
+EWC2025_046,Malr1ne,Ukraine,Europe,Team Falcons,Dota 2,Mid,22,4,None,2,0,85
+EWC2025_047,ATF,Jordan,Middle East,Team Falcons,Dota 2,Offlane,21,5,Nigma Galaxy,2,0,180
+EWC2025_048,Cr1t-,Denmark,Europe,Team Falcons,Dota 2,Support,28,10,Evil Geniuses,2,0,220
+EWC2025_049,Sneyking,USA,North America,Team Falcons,Dota 2,Support,29,11,Tundra Esports,2,0,130
+EWC2025_050,Satanic,Russia,Europe,Parivision,Dota 2,Carry,20,3,None,3,0,65
+EWC2025_051,No[o]ne-,Ukraine,Europe,Parivision,Dota 2,Mid,30,12,Virtus.pro,3,0,190
+EWC2025_052,DM,Ukraine,Europe,Parivision,Dota 2,Offlane,26,7,Natus Vincere,3,0,110
+EWC2025_053,9Class,Russia,Europe,Parivision,Dota 2,Support,22,4,None,3,0,45
+EWC2025_054,Dukalis,Russia,Europe,Parivision,Dota 2,Support,24,6,None,3,0,55
+EWC2025_055,Kiin,South Korea,Asia,Gen.G,League of Legends,Top,26,8,Afreeca Freecs,1,0,280
+EWC2025_056,Canyon,South Korea,Asia,Gen.G,League of Legends,Jungle,24,6,DAMWON KIA,1,0,350
+EWC2025_057,Chovy,South Korea,Asia,Gen.G,League of Legends,Mid,23,7,Griffin,1,0,420
+EWC2025_058,Ruler,South Korea,Asia,Gen.G,League of Legends,ADC,26,9,JD Gaming,1,0,380
+EWC2025_059,Duro,South Korea,Asia,Gen.G,League of Legends,Support,22,3,None,1,0,95
+EWC2025_060,Flandre,China,Asia,AG.AL,League of Legends,Top,27,9,EDG,2,0,220
+EWC2025_061,Tarzan,South Korea,Asia,AG.AL,League of Legends,Jungle,25,7,LNG,2,0,310
+EWC2025_062,Shanks,China,Asia,AG.AL,League of Legends,Mid,23,5,None,2,0,140
+EWC2025_063,Hope,China,Asia,AG.AL,League of Legends,ADC,24,6,JD Gaming,2,0,180
+EWC2025_064,Kael,South Korea,Asia,AG.AL,League of Legends,Support,24,5,None,2,0,85
+EWC2025_065,Doran,South Korea,Asia,T1,League of Legends,Top,24,6,Gen.G,3,0,250
+EWC2025_066,Oner,South Korea,Asia,T1,League of Legends,Jungle,22,4,None,3,0,320
+EWC2025_067,Faker,South Korea,Asia,T1,League of Legends,Mid,29,12,None,3,0,5000
+EWC2025_068,Gumayusi,South Korea,Asia,T1,League of Legends,ADC,24,5,None,3,0,450
+EWC2025_069,Keria,South Korea,Asia,T1,League of Legends,Support,23,5,None,3,0,380
+EWC2025_070,Boo,Lithuania,Europe,Team Heretics,Valorant,IGL,27,5,G2 Esports,1,0,180
+EWC2025_071,benjyfishy,UK,Europe,Team Heretics,Valorant,Duelist,20,3,None,1,0,850
+EWC2025_072,MiniBoo,Lithuania,Europe,Team Heretics,Valorant,Duelist,19,2,None,1,0,120
+EWC2025_073,RieNs,Turkey,Europe,Team Heretics,Valorant,Controller,21,3,None,1,0,95
+EWC2025_074,Wo0t,Finland,Europe,Team Heretics,Valorant,Initiator,20,2,None,1,0,110
+EWC2025_075,Boaster,UK,Europe,Fnatic,Valorant,IGL,30,5,None,2,0,520
+EWC2025_076,Alfajer,Saudi Arabia,Middle East,Fnatic,Valorant,Sentinel,19,3,None,2,0,280
+EWC2025_077,Chronicle,Russia,Europe,Fnatic,Valorant,Flex,22,5,Gambit Esports,2,0,310
+EWC2025_078,kaajak,Poland,Europe,Fnatic,Valorant,Duelist,20,2,None,2,0,85
+EWC2025_079,crashies,USA,North America,Fnatic,Valorant,Initiator,26,5,OpTic Gaming,2,0,190
+EWC2025_080,t3xture,South Korea,Asia,Gen.G,Valorant,Duelist,23,4,None,3,0,120
+EWC2025_081,Karon,South Korea,Asia,Gen.G,Valorant,Sentinel,21,3,None,3,0,85
+EWC2025_082,Munchkin,South Korea,Asia,Gen.G,Valorant,IGL,26,5,T1,3,0,150
+EWC2025_083,Ash,South Korea,Asia,Gen.G,Valorant,Controller,22,4,None,3,0,75
+EWC2025_084,Foxy9,South Korea,Asia,Gen.G,Valorant,Initiator,21,3,None,3,0,68
+EWC2025_085,Proper,South Korea,Asia,Team Falcons,Overwatch 2,DPS,22,6,San Francisco Shock,1,0,180
+EWC2025_086,MER1T,South Korea,Asia,Team Falcons,Overwatch 2,DPS,23,5,Houston Outlaws,1,0,95
+EWC2025_087,SOMEONE,South Korea,Asia,Team Falcons,Overwatch 2,Tank,21,4,Florida Mayhem,1,0,78
+EWC2025_088,Hanbin,South Korea,Asia,Team Falcons,Overwatch 2,Tank,22,5,Dallas Fuel,1,0,110
+EWC2025_089,ChiYo,South Korea,Asia,Team Falcons,Overwatch 2,Support,23,5,Dallas Fuel,1,0,85
+EWC2025_090,Fielder,South Korea,Asia,Team Falcons,Overwatch 2,Support,24,6,Dallas Fuel,1,0,92
+EWC2025_091,LBBD7,Saudi Arabia,Middle East,Al Qadsiah,Overwatch 2,DPS,22,4,None,2,0,35
+EWC2025_092,CheckMate,Saudi Arabia,Middle East,Al Qadsiah,Overwatch 2,Tank,23,5,None,2,0,28
+EWC2025_093,ZIYAD,Saudi Arabia,Middle East,Al Qadsiah,Overwatch 2,DPS,21,3,None,2,0,22
+EWC2025_094,Landon,Saudi Arabia,Middle East,Al Qadsiah,Overwatch 2,Support,24,5,None,2,0,18
+EWC2025_095,Kellex,Saudi Arabia,Middle East,Al Qadsiah,Overwatch 2,Support,22,4,None,2,0,15
+EWC2025_096,Quartz,Saudi Arabia,Middle East,Twisted Minds,Overwatch 2,DPS,21,3,None,3,0,25
+EWC2025_097,Youbi,Saudi Arabia,Middle East,Twisted Minds,Overwatch 2,Tank,22,4,None,3,0,20
+EWC2025_098,KSAA,Saudi Arabia,Middle East,Twisted Minds,Overwatch 2,Support,24,5,None,3,0,30
+EWC2025_099,FunnyAstro,UK,Europe,Twisted Minds,Overwatch 2,Support,26,7,Philadelphia Fusion,3,0,120
+EWC2025_100,Simple,Saudi Arabia,Middle East,Twisted Minds,Overwatch 2,DPS,20,2,None,3,0,12
+EWC2025_101,Serral,Finland,Europe,Basilisk,StarCraft II,Zerg,27,12,ENCE,1,0,280
+EWC2025_102,Classic,South Korea,Asia,Virtus.pro,StarCraft II,Protoss,32,14,None,2,0,150
+EWC2025_103,Cure,South Korea,Asia,Team Liquid,StarCraft II,Terran,29,11,None,3,0,95
+EWC2025_104,Xiaohai,China,Asia,KuaiShou Gaming,Street Fighter 6,Player,35,18,Qanba,1,0,320
+EWC2025_105,Blaz,South Korea,Asia,2Game Esports,Street Fighter 6,Player,25,8,None,2,0,85
+EWC2025_106,Leshar,South Korea,Asia,DRX,Street Fighter 6,Player,23,6,None,3,0,55
+EWC2025_107,ULSAN,South Korea,Asia,DN Freecs,Tekken 8,Player,26,10,None,1,0,180
+EWC2025_108,LOWHIGH,South Korea,Asia,DRX,Tekken 8,Player,28,12,None,2,0,150
+EWC2025_109,CBM,South Korea,Asia,DN Freecs,Tekken 8,Player,24,8,None,3,0,95
+EWC2025_110,ManuBachoore,Netherlands,Europe,Team Liquid,EA Sports FC 25,Player,21,5,None,1,0,180
+EWC2025_111,Brice,France,Europe,Team Vitality,EA Sports FC 25,Player,22,4,None,2,0,95
+EWC2025_112,Levi de Weerd,Netherlands,Europe,Team Liquid,EA Sports FC 25,Player,20,3,None,3,0,65
+EWC2025_113,GO1,Japan,Asia,DetonatioN FocusMe,Fatal Fury City of the Wolves,Player,30,12,Cyclops Osaka,1,0,220
+EWC2025_114,Xiaohai,China,Asia,KuaiShou Gaming,Fatal Fury City of the Wolves,Player,35,18,Qanba,2,0,320
+EWC2025_115,DarkAngel,South Korea,Asia,Natus Vincere,Fatal Fury City of the Wolves,Player,24,6,None,3,0,45
+EWC2025_116,Vatira,France,Europe,Karmine Corp,Rocket League,Player,19,5,Moist Esports,1,0,280
+EWC2025_117,Atow,France,Europe,Karmine Corp,Rocket League,Player,18,4,None,1,0,150
+EWC2025_118,dralii,France,Europe,Karmine Corp,Rocket League,Player,20,4,None,1,0,120
+EWC2025_119,Archie,UK,Europe,Geekay Esports,Rocket League,Player,19,4,None,2,0,95
+EWC2025_120,Joyo,USA,North America,Geekay Esports,Rocket League,Player,20,5,Moist Esports,2,0,180
+EWC2025_121,oaly,Netherlands,Europe,Geekay Esports,Rocket League,Player,21,5,None,2,0,85
+EWC2025_122,Trk511,Saudi Arabia,Middle East,Team Falcons,Rocket League,Player,20,4,None,3,0,55
+EWC2025_123,Rw9,Saudi Arabia,Middle East,Team Falcons,Rocket League,Player,19,3,None,3,0,42
+EWC2025_124,Kiileerrz,Saudi Arabia,Middle East,Team Falcons,Rocket League,Player,21,4,None,3,0,38
+EWC2025_125,zSmit,USA,North America,Twisted Minds,Call of Duty Warzone,Player,24,5,None,1,0,120
+EWC2025_126,Almond,USA,North America,Twisted Minds,Call of Duty Warzone,Player,23,4,None,1,0,95
+EWC2025_127,Aydan,USA,North America,Twisted Minds,Call of Duty Warzone,Player,25,6,New York Subliners,1,0,850
+EWC2025_128,Enkeo,France,Europe,Gentle Mates,Call of Duty Warzone,Player,22,3,None,2,0,35
+EWC2025_129,Gromalok,France,Europe,Gentle Mates,Call of Duty Warzone,Player,24,4,None,2,0,28
+EWC2025_130,HalloW,France,Europe,Gentle Mates,Call of Duty Warzone,Player,23,4,None,2,0,22
+EWC2025_131,Dongy,South Korea,Asia,Virtus.pro,Call of Duty Warzone,Player,22,3,None,3,0,18
+EWC2025_132,Newbz,USA,North America,Virtus.pro,Call of Duty Warzone,Player,24,5,None,3,0,65
+EWC2025_133,Sage,USA,North America,Virtus.pro,Call of Duty Warzone,Player,23,4,None,3,0,45
+EWC2025_134,ZY,China,Asia,AG.AL,CrossFire,Player,24,6,None,1,0,85
+EWC2025_135,Jwei,China,Asia,AG.AL,CrossFire,Player,22,4,None,1,0,65
+EWC2025_136,Doo,China,Asia,AG.AL,CrossFire,Player,21,3,None,1,0,55
+EWC2025_137,1222,China,Asia,AG.AL,CrossFire,Player,23,5,None,1,0,48
+EWC2025_138,ZQ,China,Asia,AG.AL,CrossFire,Player,20,3,None,1,0,35
+EWC2025_139,Xxiao,China,Asia,BaiSha Gaming,CrossFire,Player,25,7,None,2,0,72
+EWC2025_140,N9,China,Asia,BaiSha Gaming,CrossFire,Player,24,6,None,2,0,68
+EWC2025_141,577,China,Asia,BaiSha Gaming,CrossFire,Player,22,4,None,2,0,42
+EWC2025_142,Lye,China,Asia,BaiSha Gaming,CrossFire,Player,23,5,None,2,0,38
+EWC2025_143,YDSS,China,Asia,BaiSha Gaming,CrossFire,Player,21,3,None,2,0,32
+EWC2025_144,ZAY,China,Asia,Evolution Power,CrossFire,Player,24,5,None,3,0,28
+EWC2025_145,mino,China,Asia,Evolution Power,CrossFire,Player,22,4,None,3,0,25
+EWC2025_146,YZK,China,Asia,Evolution Power,CrossFire,Player,23,5,None,3,0,22
+EWC2025_147,yh,China,Asia,Evolution Power,CrossFire,Player,21,3,None,3,0,18
+EWC2025_148,xqq,China,Asia,Evolution Power,CrossFire,Player,20,3,None,3,0,15
+EWC2025_149,Rasyah,Indonesia,Asia,EVOS Esports,Free Fire,Player,22,4,None,1,0,120
+EWC2025_150,AimGOD,Indonesia,Asia,EVOS Esports,Free Fire,Player,21,3,None,1,0,95
+EWC2025_151,Reyyy,Indonesia,Asia,EVOS Esports,Free Fire,Player,20,3,None,1,0,85
+EWC2025_152,Koceel,Indonesia,Asia,EVOS Esports,Free Fire,Player,23,5,None,1,0,78
+EWC2025_153,Dutzz,Indonesia,Asia,Rex Regum Qeon,Free Fire,Player,22,4,None,2,0,65
+EWC2025_154,Abay,Indonesia,Asia,Rex Regum Qeon,Free Fire,Player,21,3,None,2,0,58
+EWC2025_155,18Deer,Indonesia,Asia,Rex Regum Qeon,Free Fire,Player,20,3,None,2,0,52
+EWC2025_156,Maal,Indonesia,Asia,Rex Regum Qeon,Free Fire,Player,24,5,None,2,0,48
+EWC2025_157,JUMP,Thailand,Asia,Team Vitality,Free Fire,Player,22,4,None,3,0,42
+EWC2025_158,COUGAR,Thailand,Asia,Team Vitality,Free Fire,Player,21,3,None,3,0,38
+EWC2025_159,ZEN1S,Thailand,Asia,Team Vitality,Free Fire,Player,23,5,None,3,0,35
+EWC2025_160,DON,Thailand,Asia,Team Vitality,Free Fire,Player,20,3,None,3,0,28
+EWC2025_161,Ran,China,Asia,AG.AL,Honor of Kings,Player,22,4,None,1,0,95
+EWC2025_162,Zoe,China,Asia,AG.AL,Honor of Kings,Player,21,3,None,1,0,85
+EWC2025_163,Sheng,China,Asia,AG.AL,Honor of Kings,Player,20,3,None,1,0,78
+EWC2025_164,YiNuo,China,Asia,AG.AL,Honor of Kings,Player,23,5,None,1,0,72
+EWC2025_165,Shuai,China,Asia,AG.AL,Honor of Kings,Player,22,4,None,1,0,65
+EWC2025_166,Qing,China,Asia,ThunderTalk Global,Honor of Kings,Player,24,5,None,2,0,58
+EWC2025_167,Sunrise,China,Asia,ThunderTalk Global,Honor of Kings,Player,21,3,None,2,0,52
+EWC2025_168,Crane,China,Asia,ThunderTalk Global,Honor of Kings,Player,22,4,None,2,0,48
+EWC2025_169,Snowy,China,Asia,ThunderTalk Global,Honor of Kings,Player,20,3,None,2,0,42
+EWC2025_170,Joy,China,Asia,ThunderTalk Global,Honor of Kings,Player,23,5,None,2,0,38
+EWC2025_171,Xuan,China,Asia,Nova Esports,Honor of Kings,Player,22,4,None,3,0,35
+EWC2025_172,Cy,China,Asia,Nova Esports,Honor of Kings,Player,21,3,None,3,0,32
+EWC2025_173,Wendy,China,Asia,Nova Esports,Honor of Kings,Player,20,3,None,3,0,28
+EWC2025_174,Muci,China,Asia,Nova Esports,Honor of Kings,Player,23,5,None,3,0,25
+EWC2025_175,Weipit,China,Asia,Nova Esports,Honor of Kings,Player,22,4,None,3,0,22
+EWC2025_176,Sanford,Philippines,Asia,Team Liquid PH,Mobile Legends Bang Bang Men,Player,22,4,None,1,0,120
+EWC2025_177,KarlTzy,Philippines,Asia,Team Liquid PH,Mobile Legends Bang Bang Men,Player,23,5,None,1,0,150
+EWC2025_178,Sanji,Philippines,Asia,Team Liquid PH,Mobile Legends Bang Bang Men,Player,21,3,None,1,0,95
+EWC2025_179,Oheb,Philippines,Asia,Team Liquid PH,Mobile Legends Bang Bang Men,Player,22,4,None,1,0,85
+EWC2025_180,Jaypee,Philippines,Asia,Team Liquid PH,Mobile Legends Bang Bang Men,Player,20,3,None,1,0,72
+EWC2025_181,Kramm,Philippines,Asia,SRG.OG,Mobile Legends Bang Bang Men,Player,22,4,None,2,0,58
+EWC2025_182,Sekys,Philippines,Asia,SRG.OG,Mobile Legends Bang Bang Men,Player,21,3,None,2,0,52
+EWC2025_183,Stormie,Philippines,Asia,SRG.OG,Mobile Legends Bang Bang Men,Player,23,5,None,2,0,48
+EWC2025_184,Innocent,Philippines,Asia,SRG.OG,Mobile Legends Bang Bang Men,Player,22,4,None,2,0,42
+EWC2025_185,Yums,Philippines,Asia,SRG.OG,Mobile Legends Bang Bang Men,Player,20,3,None,2,0,38
+EWC2025_186,Kirk,Philippines,Asia,Onic Philippines,Mobile Legends Bang Bang Men,Player,22,4,None,3,0,35
+EWC2025_187,K1NG KONG,Philippines,Asia,Onic Philippines,Mobile Legends Bang Bang Men,Player,21,3,None,3,0,32
+EWC2025_188,Super Frince,Philippines,Asia,Onic Philippines,Mobile Legends Bang Bang Men,Player,23,5,None,3,0,28
+EWC2025_189,Kelra,Philippines,Asia,Onic Philippines,Mobile Legends Bang Bang Men,Player,22,4,None,3,0,25
+EWC2025_190,Brusko,Philippines,Asia,Onic Philippines,Mobile Legends Bang Bang Men,Player,20,3,None,3,0,22
+EWC2025_191,Fumi,Philippines,Asia,Team Vitality,Mobile Legends Bang Bang Women,Player,21,3,None,1,0,65
+EWC2025_192,Vival,Philippines,Asia,Team Vitality,Mobile Legends Bang Bang Women,Player,20,3,None,1,0,58
+EWC2025_193,Cinny,Philippines,Asia,Team Vitality,Mobile Legends Bang Bang Women,Player,22,4,None,1,0,52
+EWC2025_194,Chell,Philippines,Asia,Team Vitality,Mobile Legends Bang Bang Women,Player,21,3,None,1,0,48
+EWC2025_195,Vivian,Philippines,Asia,Team Vitality,Mobile Legends Bang Bang Women,Player,23,5,None,1,0,42
+EWC2025_196,Aria,Philippines,Asia,Gaimin Gladiators,Mobile Legends Bang Bang Women,Player,22,4,None,2,0,38
+EWC2025_197,Nicholette,Philippines,Asia,Gaimin Gladiators,Mobile Legends Bang Bang Women,Player,21,3,None,2,0,35
+EWC2025_198,Sayori,Philippines,Asia,Gaimin Gladiators,Mobile Legends Bang Bang Women,Player,20,3,None,2,0,32
+EWC2025_199,Panda,Philippines,Asia,Gaimin Gladiators,Mobile Legends Bang Bang Women,Player,23,5,None,2,0,28
+EWC2025_200,Ashlay,Philippines,Asia,Gaimin Gladiators,Mobile Legends Bang Bang Women,Player,22,4,None,2,0,25
+EWC2025_201,Hlaing,Myanmar,Asia,Terror Queens,Mobile Legends Bang Bang Women,Player,21,3,None,3,0,22
+EWC2025_202,Ruli,Myanmar,Asia,Terror Queens,Mobile Legends Bang Bang Women,Player,20,3,None,3,0,18
+EWC2025_203,LunaLynn,Myanmar,Asia,Terror Queens,Mobile Legends Bang Bang Women,Player,22,4,None,3,0,15
+EWC2025_204,CKOSHIII,Myanmar,Asia,Terror Queens,Mobile Legends Bang Bang Women,Player,23,5,None,3,0,12
+EWC2025_205,Kuu,Myanmar,Asia,Terror Queens,Mobile Legends Bang Bang Women,Player,21,3,None,3,0,10
+EWC2025_206,xmpl,Russia,Europe,Twisted Minds,PUBG Battlegrounds,Player,24,5,None,1,0,85
+EWC2025_207,BatulinS,Russia,Europe,Twisted Minds,PUBG Battlegrounds,Player,23,4,None,1,0,72
+EWC2025_208,Perfect1ks,Russia,Europe,Twisted Minds,PUBG Battlegrounds,Player,22,4,None,1,0,65
+EWC2025_209,Lu,Russia,Europe,Twisted Minds,PUBG Battlegrounds,Player,21,3,None,1,0,58
+EWC2025_210,Tosi,South Korea,Asia,Gen.G,PUBG Battlegrounds,Player,24,5,None,2,0,52
+EWC2025_211,F1ame,South Korea,Asia,Gen.G,PUBG Battlegrounds,Player,23,4,None,2,0,48
+EWC2025_212,Orca,South Korea,Asia,Gen.G,PUBG Battlegrounds,Player,22,4,None,2,0,42
+EWC2025_213,BeaN,South Korea,Asia,Gen.G,PUBG Battlegrounds,Player,21,3,None,2,0,38
+EWC2025_214,hwinn,USA,North America,Team Falcons,PUBG Battlegrounds,Player,24,5,None,3,0,35
+EWC2025_215,TGLTN,Australia,Oceania,Team Falcons,PUBG Battlegrounds,Player,23,4,None,3,0,32
+EWC2025_216,Shrimzy,USA,North America,Team Falcons,PUBG Battlegrounds,Player,22,4,None,3,0,28
+EWC2025_217,Kickstart,USA,North America,Team Falcons,PUBG Battlegrounds,Player,21,3,None,3,0,25
+EWC2025_218,Smile,Myanmar,Asia,Yangon Galacticos,PUBG Mobile,Player,22,4,None,1,0,65
+EWC2025_219,Marnett,Myanmar,Asia,Yangon Galacticos,PUBG Mobile,Player,21,3,None,1,0,58
+EWC2025_220,Romeo,Myanmar,Asia,Yangon Galacticos,PUBG Mobile,Player,20,3,None,1,0,52
+EWC2025_221,SAYCLOUD,Myanmar,Asia,Yangon Galacticos,PUBG Mobile,Player,23,5,None,1,0,48
+EWC2025_222,Suk,China,Asia,Weibo Gaming,PUBG Mobile,Player,24,5,None,2,0,42
+EWC2025_223,Order,China,Asia,Weibo Gaming,PUBG Mobile,Player,23,4,None,2,0,38
+EWC2025_224,33z,China,Asia,Weibo Gaming,PUBG Mobile,Player,22,4,None,2,0,35
+EWC2025_225,HECC,China,Asia,Weibo Gaming,PUBG Mobile,Player,21,3,None,2,0,32
+EWC2025_226,Zyol,Mongolia,Asia,Alpha Gaming,PUBG Mobile,Player,22,4,None,3,0,28
+EWC2025_227,DOK,Mongolia,Asia,Alpha Gaming,PUBG Mobile,Player,21,3,None,3,0,25
+EWC2025_228,REFUS,Mongolia,Asia,Alpha Gaming,PUBG Mobile,Player,23,5,None,3,0,22
+EWC2025_229,TOP,Mongolia,Asia,Alpha Gaming,PUBG Mobile,Player,20,3,None,3,0,18
+EWC2025_230,Savage,Brazil,South America,Team Secret,Rainbow Six Siege X,Player,24,5,None,1,0,95
+EWC2025_231,jume,Brazil,South America,Team Secret,Rainbow Six Siege X,Player,23,4,None,1,0,85
+EWC2025_232,Adrian,Brazil,South America,Team Secret,Rainbow Six Siege X,Player,22,4,None,1,0,78
+EWC2025_233,Mowwwgli,Brazil,South America,Team Secret,Rainbow Six Siege X,Player,21,3,None,1,0,72
+EWC2025_234,NoaUrz,Brazil,South America,Team Secret,Rainbow Six Siege X,Player,25,6,None,1,0,65
+EWC2025_235,Alem4o,Brazil,South America,G2 Esports,Rainbow Six Siege X,Player,24,5,None,2,0,58
+EWC2025_236,Doki,UK,Europe,G2 Esports,Rainbow Six Siege X,Player,23,4,None,2,0,52
+EWC2025_237,BlaZ,France,Europe,G2 Esports,Rainbow Six Siege X,Player,22,4,None,2,0,48
+EWC2025_238,Loira,Brazil,South America,G2 Esports,Rainbow Six Siege X,Player,21,3,None,2,0,42
+EWC2025_239,Stompn,Brazil,South America,G2 Esports,Rainbow Six Siege X,Player,24,5,None,2,0,38
+EWC2025_240,FelipeX,Brazil,South America,Furia Esports,Rainbow Six Siege X,Player,22,4,None,3,0,35
+EWC2025_241,HerdsZ,Brazil,South America,Furia Esports,Rainbow Six Siege X,Player,23,5,None,3,0,32
+EWC2025_242,Jv92,Brazil,South America,Furia Esports,Rainbow Six Siege X,Player,21,3,None,3,0,28
+EWC2025_243,Kheyze,Brazil,South America,Furia Esports,Rainbow Six Siege X,Player,24,5,None,3,0,25
+EWC2025_244,nade,Brazil,South America,Furia Esports,Rainbow Six Siege X,Player,22,4,None,3,0,22
+EWC2025_245,Luke Bennett,UK,Europe,BMW M Team Redline Red Bull Sim Racing,Rennsport,Driver,25,7,None,1,0,85
+EWC2025_246,Jeffery Rietveld,Netherlands,Europe,BMW M Team Redline Red Bull Sim Racing,Rennsport,Driver,24,6,None,1,0,72
+EWC2025_247,Sebastian Job,Germany,Europe,BMW M Team Redline Red Bull Sim Racing,Rennsport,Driver,23,5,None,1,0,65
+EWC2025_248,Kevin Siggy,Austria,Europe,BMW M Team Redline Red Bull Sim Racing,Rennsport,Driver,22,4,None,1,0,58
+EWC2025_249,Kevin Ellis Jr,USA,North America,Virtus.pro,Rennsport,Driver,24,5,None,2,0,52
+EWC2025_250,Daire McCormack,Ireland,Europe,Virtus.pro,Rennsport,Driver,23,4,None,2,0,48
+EWC2025_251,Vojtech Fiala,Czech Republic,Europe,Virtus.pro,Rennsport,Driver,22,4,None,2,0,42
+EWC2025_252,Mikhail Statsenko,Russia,Europe,Virtus.pro,Rennsport,Driver,21,3,None,2,0,38
+EWC2025_253,Thibault Cazaubon,France,Europe,Team Vitality,Rennsport,Driver,24,5,None,3,0,35
+EWC2025_254,Marcell Csincsik,Hungary,Europe,Team Vitality,Rennsport,Driver,23,4,None,3,0,32
+EWC2025_255,Erhan Jajovski,North Macedonia,Europe,Team Vitality,Rennsport,Driver,22,4,None,3,0,28
+EWC2025_256,Jiri Toman,Czech Republic,Europe,Team Vitality,Rennsport,Driver,21,3,None,3,0,25
+EWC2025_257,Saopimi,China,Asia,Weibo Gaming,Teamfight Tactics,Player,22,4,None,1,0,65
+EWC2025_258,LBTZ,China,Asia,Weibo Gaming,Teamfight Tactics,Player,21,3,None,1,0,58
+EWC2025_259,Guan,China,Asia,Weibo Gaming,Teamfight Tactics,Player,23,5,None,1,0,52
+EWC2025_260,TianLong,China,Asia,Weibo Gaming,Teamfight Tactics,Player,20,3,None,1,0,48
+EWC2025_261,Maris,Russia,Europe,Virtus.pro,Teamfight Tactics,Player,24,5,None,2,0,42
+EWC2025_262,Milo,Russia,Europe,Virtus.pro,Teamfight Tactics,Player,22,4,None,2,0,38
+EWC2025_263,k1an,Russia,Europe,Virtus.pro,Teamfight Tactics,Player,21,3,None,2,0,35
+EWC2025_264,NCC1,Russia,Europe,Virtus.pro,Teamfight Tactics,Player,23,5,None,2,0,32
+EWC2025_265,Binteum,South Korea,Asia,T1,Teamfight Tactics,Player,22,4,None,3,0,28
+EWC2025_266,sCsC,South Korea,Asia,T1,Teamfight Tactics,Player,21,3,None,3,0,25
+EWC2025_267,dunizuni,South Korea,Asia,T1,Teamfight Tactics,Player,23,5,None,3,0,22
+EWC2025_268,CrazyMoving,South Korea,Asia,T1,Teamfight Tactics,Player,20,3,None,3,0,18
+EWC2025_269,Opale,France,Europe,AEGIS,Teamfight Tactics,Player,22,4,None,3,0,15
+EWC2025_270,Pas de Bol,France,Europe,AEGIS,Teamfight Tactics,Player,21,3,None,3,0,12
+EWC2025_271,Lyyyress,France,Europe,AEGIS,Teamfight Tactics,Player,23,5,None,3,0,10
+EWC2025_272,Gobosteur,France,Europe,AEGIS,Teamfight Tactics,Player,20,3,None,3,0,8

@@ -1,0 +1,17 @@
+Placement,Points,System_Type,Description
+1,1000,Standard,Winner
+2,600,Standard,Runner-up
+3,350,Standard,Third place
+4,200,Standard,Fourth place
+5,110,Standard,Fifth place
+6,110,Standard,Sixth place
+7,110,Standard,Seventh place
+8,110,Standard,Eighth place
+1,1000,Co-Placement,Winner (shared)
+2,600,Co-Placement,Runner-up (shared)
+3,350,Co-Placement,Third place (shared)
+4,200,Co-Placement,Fourth place (shared)
+5,110,Co-Placement,Fifth place (shared)
+6,110,Co-Placement,Sixth place (shared)
+7,110,Co-Placement,Seventh place (shared)
+8,110,Co-Placement,Eighth place (shared)
